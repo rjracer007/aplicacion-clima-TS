@@ -1,72 +1,44 @@
-# React + TypeScript + Vite
+# 🌤️ WeatherHub - Clima en Tiempo Real
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**WeatherHub** es una aplicación web moderna y minimalista diseñada para consultar el estado del clima de cualquier ciudad del mundo. Construida con **React 19**, **Vite** y el nuevo **Tailwind CSS v4**, ofrece una experiencia de usuario fluida con una estética *Glassmorphism*.
 
-Currently, two official plugins are available:
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Características Principales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Búsqueda Global:** Consulta datos precisos de miles de ciudades gracias a la API de OpenWeather.
+* **Interfaz Glassmorphism:** Diseño ultra moderno con efectos de desenfoque y transparencias.
+* **UI Dinámica:** El fondo de la aplicación y los iconos cambian automáticamente según la temperatura y el estado del cielo (Soleado, Lluvia, Nieve, etc.).
+* **Historial Local:** Almacenamiento persistente de las últimas 5 búsquedas mediante `localStorage`.
+* **Totalmente Responsive:** Optimizada para dispositivos móviles, tablets y escritorio.
+* **Feedback de Usuario:** Incluye *Skeletons* de carga y manejo de errores para búsquedas fallidas.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Stack Tecnológico
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* **Frontend:** React.js (Vite)
+* **Lenguaje:** TypeScript
+* **Estilos:** Tailwind CSS v4
+* **Iconografía:** Lucide React
+* **Peticiones:** Axios
+* **API:** OpenWeatherMap API
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Instalación y Configuración
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Sigue estos pasos para ejecutar el proyecto localmente:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/tu-usuario/clima-app.git](https://github.com/tu-usuario/clima-app.git)
+   cd clima-app
     },
   },
 ])
